@@ -22,7 +22,11 @@ Bu workshop sonunda katılımcılar şu becerileri kazanacaktır:
 - Kenar, kontur ve geometrik şekil tespiti yapma.
 - Webcam görüntüsü üzerinden gerçek zamanlı bilgisayarlı görü uygulamaları (renk takibi, yüz/nesne tespiti vb.) geliştirme.
 
+
+
 ![](https://user-images.githubusercontent.com/37533624/37893817-a42102ac-30cb-11e8-81ea-3e981cd81f37.png)
+
+
 
 
 📚 Workshop Müfredatı
@@ -35,6 +39,12 @@ Bu workshop sonunda katılımcılar şu becerileri kazanacaktır:
 | **04** | **Kenar ve Kontur Tespiti** | Canny kenar tespiti, kontur bulma ve çizdirme, sınırlayıcı kutular (bounding boxes) |
 | **05** | **Video ve Gerçek Zamanlı İşleme** | Webcam bağlantısı, kare kare (frame-by-frame) işleme, FPS hesaplama |
 | **06** | **Mini Proje** | Gerçek zamanlı nesne/yüz tespiti veya renk tabanlı takip uygulaması |
+
+
+![](https://cdn.pixabay.com/photo/2013/07/12/19/20/rainbow-colors-154569_640.png)
+
+![](https://avatars.mds.yandex.net/i?id=c7444d52dd24f3de9c672209449a7b5e44ee5c95-9232692-images-thumbs&n=13)
+
 
 ![](https://vikiperm.com/frontend/web/uploads/2019/zima_zima_2023/x45czczdbxytyyrqit_vd107wdop7cd6j9u850e3kotrmdo5ci176pmxjdnof-8woqxdsq6d5skzgvgfyumvkkuh.jpg)
 

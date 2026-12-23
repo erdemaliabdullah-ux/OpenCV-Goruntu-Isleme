@@ -150,7 +150,6 @@ Bu workshop sonunda katılımcılar şu becerileri kazanacaktır:
 - **Amaç:** Farklı gürültü tiplerine karşı en uygun filtreyi matematiksel (PSNR - dB) olarak belirlemek.
 - **İçerik:** **Gaussian gürültü** (sensör kumlanması) ve **Tuz-Biber gürültüsü** (bozuk pikseller) simüle ederek *Ortalama*, *Gauss* ve *Medyan* filtrelerini PSNR puanlarıyla yarıştırır.
 
-![](https://www.researchgate.net/profile/Md-Baharul-Islam/publication/268807675/figure/fig6/AS:295374188236813@1447434102331/llustration-of-the-PSNR-measure.png)
 
 ### 10. `_10_ders.py` — Canlı Gürültü Temizleme, Keskinlik ve Detay Kaybı Analizi
 - **Amaç:** Gerçek zamanlı videoda filtrelerin hız (FPS), keskinlik ve kenar koruma performanslarını incelemek.

@@ -247,4 +247,3 @@ OpenCV-Goruntu-Isleme/
 ![](https://avatars.mds.yandex.net/i?id=c7444d52dd24f3de9c672209449a7b5e44ee5c95-9232692-images-thumbs&n=13)
 
 ![](https://vikiperm.com/frontend/web/uploads/2019/zima_zima_2023/x45czczdbxytyyrqit_vd107wdop7cd6j9u850e3kotrmdo5ci176pmxjdnof-8woqxdsq6d5skzgvgfyumvkkuh.jpg)
-````[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]

@@ -41,33 +41,13 @@ d03_01_histogram_analizi.py # 7. ve 8. dersler için yardımcı histogram modül
 | **05** | **Video ve Gerçek Zamanlı İşleme** | Webcam bağlantısı, kare kare (frame-by-frame) işleme, FPS hesaplama |
 | **06** | **Mini Proje** | Gerçek zamanlı nesne/yüz tespiti veya renk tabanlı takip uygulaması |
 
-.
-├── _1_ders.py                  # Ortam kurulumu ve test
-├── _2_ders.py                  # Görsel okuma ve künye
-├── _3_ders.py                  # Görsel ve canlı kamera
-├── _4_ders.py                  # ROI, döndürme ve dijital zoom
-├── _5_ders.py                  # Aritmetik tuzağı ve canlı filigran
-├── _6_ders.py                  # Canlı kenar tespiti ve video kaydı
-├── _7_Ders.py                  # Germe, eşitleme, CLAHE ve LAB uzayı
-├── _8_Ders.py                  # Canlı histogram analizi
-├── _9_Ders.py                  # Gürültü türleri ve PSNR filtre yarışı
-├── _10_ders.py                 # Canlı filtreleme, FPS ve detay kaybı
-├── _11_ders.py                 # Kenar tespiti (Canny & Sobel)
-├── _12_ders.py                 # Canlı sabit, Otsu ve adaptif eşikleme
-├── _13_Ders.py                 # Morfolojik işlemler
-├── _14_Ders.py                 # Canlı HSV renk maskeleme ve morfoloji
-├── _15_Ders.py                 # Kontur, bounding box ve centroid
-├── _16_Ders.py                 # Çoklu nesne takibi ve çizgi sayacı
-├── _17_Ders.py                 # CustomTkinter görüntü işleme arayüzü
-├── _18_Ders.py                 # KVKK yüz ve plaka maskeleme
-├── _19_Ders.py                 # Su üstü hedef tespiti (Renk/MOG2/Kesişim)
-├── _20_ders.py                 # Otonom karar destek sistemi ve telemetri
-├── _21_ders.py                 # YOLOv8 canlı tespit, güven eşiği ve model kıyaslama
-├── _22_ders.py                 # YOLOv8 + ByteTrack gerçek zamanlı yol güvenliği analizi
-├── d03_01_histogram_analizi.py # 7. ve 8. dersler için yardımcı histogram modülü
-├── resimler/                   # Örnek görseller (örn: renk.gif)
-├── veri/                       # Test görselleri, yedek videolar ve modeller
-└── ciktilar/                   # Kaydedilen görsel, video ve JSON analiz çıktıları
+📋 İçindekiler
+
+- [Kurulum ve Gereksinimler](#-kurulum-ve-gereksinimler)
+- [Ders İçerikleri ve Dosya Açıklamaları](#-ders-i̇çerikleri-ve-dosya-açıklamaları)
+- [Proje Klasör Yapısı](#-proje-klasör-yapısı)
+- [Çalıştırma](#-çalıştırma)
+- [Sosyal Medya ve İletişim](#-sosyal-medya-ve-i̇letişim)
 
 
 ![](https://cdn.pixabay.com/photo/2013/07/12/19/20/rainbow-colors-154569_640.png)

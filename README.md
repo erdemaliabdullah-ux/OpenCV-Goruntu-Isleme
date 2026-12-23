@@ -150,6 +150,7 @@ Bu workshop sonunda katılımcılar şu becerileri kazanacaktır:
 - **Amaç:** Farklı gürültü tiplerine karşı en uygun filtreyi matematiksel (PSNR - dB) olarak belirlemek.
 - **İçerik:** **Gaussian gürültü** (sensör kumlanması) ve **Tuz-Biber gürültüsü** (bozuk pikseller) simüle ederek *Ortalama*, *Gauss* ve *Medyan* filtrelerini PSNR puanlarıyla yarıştırır.
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR450-01DxWc3u-AsQpv3ihRtF_rubc707-YT10S2gWYOtBSu0yVKTdNq3_&s=10)
 
 ### 10. `_10_ders.py` — Canlı Gürültü Temizleme, Keskinlik ve Detay Kaybı Analizi
 - **Amaç:** Gerçek zamanlı videoda filtrelerin hız (FPS), keskinlik ve kenar koruma performanslarını incelemek.
@@ -194,6 +195,8 @@ Bu workshop sonunda katılımcılar şu becerileri kazanacaktır:
 - **İçerik:** Haar Cascade (`haarcascade_frontalface_default.xml`) ile yüz tespiti, Canny + morfoloji + oran filtresi ile plaka adayı tespiti yapar. **Bulanıklaştırma (`blur`)**, **Pikselleştirme (`mozaik`)** ve **Düz Kapatma (`kapat`)** yöntemlerini destekler.
 - **Kontroller:** `y` (yöntem değiştir), `i` (tespit kutularını göster/gizle), `s` (`ciktilar/` klasörüne kaydet), `q` (çıkış).
 
+![](https://avatars.mds.yandex.net/i?id=c7444d52dd24f3de9c672209449a7b5e44ee5c95-9232692-images-thumbs&n=13)
+
 ### 19. `_19_Ders.py` — Su Üstü Hedef Tespiti (Renk, Hareket ve Kesişim)
 - **Amaç:** Deniz yüzeyi gibi dalgalı ve parlamalı ortamlarda hedef tespiti yapmak.
 - **İçerik:** LAB+CLAHE aydınlatma dengelemesi, otomatik su rengi öğrenme, güneş parlaması bastırma ve ufuk üstü filtreleme uygular. **Renk tabanlı**, **Hareket tabanlı (MOG2)** ve ikisinin ortak kararı olan **Kesişim** modlarını canlı olarak karşılaştırır.
@@ -213,6 +216,8 @@ Bu workshop sonunda katılımcılar şu becerileri kazanacaktır:
 - **Amaç:** Derin öğrenme tabanlı araç tespiti, çoklu nesne takibi ve şerit bazlı trafik yoğunluğu analizi gerçekleştirmek.
 - **İçerik:** `yolov8s.pt` ve `bytetrack.yaml` kullanarak araçları (otomobil, motosiklet, otobüs, kamyon) takip eder ve yörünge izlerini çizer. **SOL ŞERİT** (yeşil) ve **SAĞ ŞERİT** (kırmızı) poligonları içinde anlık ve toplam benzersiz araç sayımını yapar; yoğunluğu (`AKICI`, `ORTA`, `YOGUN`) canlı raporlar. Çıkışta analiz verilerini `ciktilar/trafik_analizi.json` dosyasına kaydeder.
 - **Kontroller:** `a`/`z` (kare atlama +/- ile FPS optimizasyonu), `+`/`-` (güven eşiği), `q` (çıkış).
+
+![](https://vikiperm.com/frontend/web/uploads/2019/zima_zima_2023/x45czczdbxytyyrqit_vd107wdop7cd6j9u850e3kotrmdo5ci176pmxjdnof-8woqxdsq6d5skzgvgfyumvkkuh.jpg)
 
 ---
 
@@ -249,8 +254,3 @@ OpenCV-Goruntu-Isleme/
 ├── ciktilar/                   # Kaydedilen görsel, video ve JSON analiz çıktıları
 └── README.md                   # Proje dokümantasyonu
 ```
-
-
-![](https://avatars.mds.yandex.net/i?id=c7444d52dd24f3de9c672209449a7b5e44ee5c95-9232692-images-thumbs&n=13)
-
-![](https://vikiperm.com/frontend/web/uploads/2019/zima_zima_2023/x45czczdbxytyyrqit_vd107wdop7cd6j9u850e3kotrmdo5ci176pmxjdnof-8woqxdsq6d5skzgvgfyumvkkuh.jpg)

@@ -175,6 +175,8 @@ Bu workshop sonunda katılımcılar şu becerileri kazanacaktır:
 - **İçerik:** HSV alt/üst sınırlarını ve morfoloji çekirdek boyutunu canlı olarak ayarlama imkânı sunar. Ekran ortasındaki cismin rengini (kırmızı için çift aralık dahil) otomatik öğrenebilir.
 - **Kontroller:** `p` (ortadaki cismin rengini öğren), `m` (morfolojiyi aç/kapa), `q` (çıkış).
 
+![](https://lindevs.com/uploads/posts/thumbnail/original/2022/01/convert_image_from_rgb_to_hsv_color_space_using_opencv_featured_image.png?v=1680423720)
+
 ### 15. `_15_Ders.py` — Kontur, Sınırlayıcı Kutu (Bounding Box) ve Ağırlık Merkezi (Centroid)
 - **Amaç:** İkili maskeden gerçek nesneleri ayıklayıp geometrik özelliklerini çıkarmak.
 - **İçerik:** Farklı `asgari_alan` eşiklerinin gürültü temizliğine etkisini raporlar. Bulunan nesneleri alana göre sıralar; her nesne için sınırlayıcı kutu (`boundingRect`), ağırlık merkezi (`moments`) ve en/boy oranını çizer.

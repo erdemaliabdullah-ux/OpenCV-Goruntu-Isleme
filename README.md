@@ -26,10 +26,6 @@ Bu depo (repository), **OpenCV ile Bilgisayarlı Görü Uygulamaları | Uygulama
 - [Kurulum](#kurulum)
 - [Ders İçerikleri ve Dosya Açıklamaları](#dersler)
 - [Proje Klasör Yapısı](#yapi)
-- [Kullanım ve Çalıştırma](#calistirma)
-- [Katkıda Bulunma](#katki)
-- [Lisans](#lisans)
-- [Sosyal Medya ve İletişim](#iletisim)
 
 ![](https://user-images.githubusercontent.com/37533624/37893817-a42102ac-30cb-11e8-81ea-3e981cd81f37.png)
 
@@ -247,45 +243,6 @@ OpenCV-Goruntu-Isleme/
 └── README.md                   # Proje dokümantasyonu
 ```
 
----
-
-<a id="calistirma"></a>
-## 🚀 Kullanım ve Çalıştırma
-
-İlgili ders dosyasını terminal üzerinden doğrudan çalıştırabilirsiniz:
-
-```bash
-python _1_ders.py
-```
-
-Örneğin YOLOv8 tabanlı yol güvenliği analizini başlatmak için:
-
-```bash
-python _22_ders.py
-```
-
----
-
-<a id="katki"></a>
-## 🤝 Katkıda Bulunma
-
-Workshop materyallerini geliştirmek, hata bildirmek veya yeni örnekler eklemek için issue açabilir ya da pull request gönderebilirsiniz.
-
----
-
-<a id="lisans"></a>
-## 📄 Lisans
-
-Bu proje MIT Lisansı ile lisanslanmıştır. Detaylar için `LICENSE` dosyasına göz atabilirsiniz.
-
----
-
-<a id="iletisim"></a>
-## 📢 Sosyal Medya ve İletişim
-
-Workshop içerikleri ve daha fazlası için:
-- **YouTube:** [@danismanliogrenme](https://youtube.com/@danismanliogrenme)
-- **Instagram:** [@danismanliogrenme](https://instagram.com/danismanliogrenme)
 
 ![](https://avatars.mds.yandex.net/i?id=c7444d52dd24f3de9c672209449a7b5e44ee5c95-9232692-images-thumbs&n=13)
 

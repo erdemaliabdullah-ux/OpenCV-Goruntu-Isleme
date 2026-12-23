@@ -108,6 +108,8 @@ Bu workshop sonunda katılımcılar şu becerileri kazanacaktır:
 - **Amaç:** Workshop ortamının ve kütüphanelerin doğru kurulduğunu doğrulamak.
 - **İçerik:** Python, OpenCV, NumPy, Matplotlib ve Pillow sürümlerini terminale yazdırır. NumPy ile `300x400` siyah RGB tuval oluşturur, üzerine yeşil daire (`cv2.circle`) ve metin (`cv2.putText`) çizerek pencerede görüntüler.
 
+![](https://github.com/acetinkaya/OpenCV-ile-Bilgisayarli-Goru-Uygulamalari-Veriyi-isle-Gelecegi-Kodla/blob/main/D1_goruntunun_anatomisi_gorsel.png)
+
 ### 2. `_2_ders.py` — Görsel Okuma ve Resim Künyesi
 - **Amaç:** Diskten görüntü okuma ve temel matris özelliklerini inceleme.
 - **İçerik:** `resimler/renk.gif` dosyasını `cv2.imread` ile okur; dosya bulunamazsa otomatik olarak turuncu dikdörtgen ve mavi daire içeren yedek test görseli üretir. Görselin boyutlarını (`yükseklik`, `genişlik`, `kanal`) terminale yazdırır.
@@ -120,6 +122,8 @@ Bu workshop sonunda katılımcılar şu becerileri kazanacaktır:
 ### 4. `_4_ders.py` — ROI (İlgi Alanı), Döndürme ve Dijital Zoom
 - **Amaç:** Görüntünün belirli bir bölgesini işleme ve geometrik dönüşümler uygulama.
 - **İçerik:** `veri/resim/ornek.jpg` (veya otomatik ızgaralı test görseli) üzerinde 2x2 panel halinde 4 işlem gösterir: **ROI seçimi**, **sadece ROI alanını bulanıklaştırma (`GaussianBlur`)**, **30 derece döndürme (`warpAffine`)** ve **2x dijital zoom**.
+
+![](https://www.infirayoutdoor.com/js/htmledit/kindeditor/attached/20211026/20211026190244_40885.jpg)
 
 ### 5. `_5_ders.py` — Görüntü Aritmetiği ve Canlı Filigran (Watermark)
 - **Amaç:** `uint8` taşma (overflow) sorununu anlamak ve gerçek zamanlı katman bindirmek.
@@ -145,6 +149,8 @@ Bu workshop sonunda katılımcılar şu becerileri kazanacaktır:
 ### 9. `_9_Ders.py` — Gürültü Türleri ve Filtre Yarışması (PSNR Ölçümü)
 - **Amaç:** Farklı gürültü tiplerine karşı en uygun filtreyi matematiksel (PSNR - dB) olarak belirlemek.
 - **İçerik:** **Gaussian gürültü** (sensör kumlanması) ve **Tuz-Biber gürültüsü** (bozuk pikseller) simüle ederek *Ortalama*, *Gauss* ve *Medyan* filtrelerini PSNR puanlarıyla yarıştırır.
+
+![](https://www.researchgate.net/profile/Md-Baharul-Islam/publication/268807675/figure/fig6/AS:295374188236813@1447434102331/llustration-of-the-PSNR-measure.png)
 
 ### 10. `_10_ders.py` — Canlı Gürültü Temizleme, Keskinlik ve Detay Kaybı Analizi
 - **Amaç:** Gerçek zamanlı videoda filtrelerin hız (FPS), keskinlik ve kenar koruma performanslarını incelemek.
@@ -177,6 +183,8 @@ Bu workshop sonunda katılımcılar şu becerileri kazanacaktır:
 - **Amaç:** Kareler boyunca nesnelere sabit kimlik (ID) atamak ve yönlü sayım yapmak.
 - **İçerik:** Yapay trafik sahnesi (veya kamera/video) üzerinde `MerkezIzleyici` sınıfı ile mesafe tabanlı ID takibi yapar, her nesnenin arkasına yörünge izi çizer ve `CizgiSayaci` ile sarı çizgiyi aşağı/yukarı geçen nesneleri sayar.
 - **Kontrol:** `q` ile çıkış.
+
+![](https://b2633864.assetcdn.net/2633864/wp-content/uploads/2018/07/simple_object_tracking_featured.jpg?lossy=2&strip=1&webp=1)
 
 ### 17. `_17_Ders.py` — Modern Masaüstü Görüntü İşleme Arayüzü (CustomTkinter GUI)
 - **Amaç:** Görüntü işleme algoritmalarını kullanıcı dostu bir masaüstü uygulamasına entegre etmek.
